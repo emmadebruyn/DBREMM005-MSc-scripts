@@ -1,20 +1,4 @@
-This is great work already — your figures are solid and the logic is correct. We’ll just:
-  
-  Tidy + humanise the code (no tutorial vibes)
 
-Make file paths GitHub-friendly
-
-Make the script clearly “Figure 5 + Figure 6”
-
-Remove small inconsistencies (sector naming, duplicate bits)
-
-Add a clean statistical test to support your skewness claim (mean > median)
-
-Keep outputs identical
-
-I’ll keep your casual analysis style and not over-format with dividers.
-
-✅ Cleaned + reorganised version (same outputs, Figure 5 & 6)
 # Load libraries
 library(dplyr)
 library(ggplot2)
@@ -203,4 +187,5 @@ skew_test
 # Optional: Shapiro-Wilk to show non-normality
 effort_annual %>%
   group_by(Ice_Sector) %>%
+
   summarise(shapiro_p = shapiro.test(total_effort_km)$p.value)
